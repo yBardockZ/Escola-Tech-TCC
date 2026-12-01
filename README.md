@@ -1,7 +1,7 @@
 # Escola Tech — Arquitetura Cloud Resiliente e Segura na AWS
 
 > **Projeto de arquitetura (não implementado)** criado como Trabalho de Conclusão do programa **AWS re/Start — Escola da Nuvem**. O trabalho original foi feito em equipe; fui responsável pelo planejamento da arquitetura e pela documentação, e esta versão revisada (diagrama, documentação e estimativa de custos) foi refeita por mim.
-> Este repositório contém o desenho da solução, a documentação técnica e a estimativa de custos. A implementação com Terraform está no [roadmap](#roadmap).
+> Este repositório contém o desenho da solução, a documentação técnica e a estimativa de custos.
 
 ![Diagrama de arquitetura](diagrams/arquitetura.png)
 
